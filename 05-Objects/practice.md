@@ -11,7 +11,9 @@
 1.
 
 ```js
-const p={name:"Book",price:200}; const sale={...p,price:p.price*.9}; console.log(sale);
+const p={name:"Book",price:200}; 
+const sale={...p,price:p.price*.9}; 
+console.log(sale);
 ```
 
 2. Input validate karo aur invalid case ko clearly handle karo.
