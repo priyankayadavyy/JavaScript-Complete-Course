@@ -2,7 +2,9 @@
 
 ## Hinglish explanation
 
-Function reusable instructions hain. Parameters inputs aur return output hai. Arrow syntax concise hai; callback function ko argument ke roop mein pass karte hain.
+Function reusable instructions hain. Parameters inputs aur return output hai.
+Arrow syntax concise hai.
+callback function ko argument ke roop mein pass karte hain.
 
 ## Example and expected output
 
