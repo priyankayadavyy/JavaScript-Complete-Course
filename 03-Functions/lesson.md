@@ -30,7 +30,11 @@ Functions ka use real apps mein input, data, UI ya repeated business logic ko re
 2. Default parameter aur rest parameter kaise kaam karte hain?
 3. Callback function kya hota hai?
 
-Function declaration is hoisted; function expression variable mein assign hota hai. Default parameter missing value ko handle karta hai. Rest parameter (`...values`) multiple arguments ko array banata hai. Callback example: `[1, 2].map(n => n * 2)`. Recursion mein function apne aap ko call karta hai; base case zaroori hai.
+Function declaration is hoisted; 
+function expression variable mein assign hota hai. Default parameter missing value ko handle karta hai. 
+Rest parameter (`...values`) multiple arguments ko array banata hai. 
+Callback example: `[1, 2].map(n => n * 2)`. Recursion mein function apne aap ko call karta hai; 
+base case zaroori hai.
 
 ```js
 function factorial(n) {
