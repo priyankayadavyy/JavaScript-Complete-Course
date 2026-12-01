@@ -11,7 +11,12 @@
 1.
 
 ```js
-function counter(){let n=0;return ()=>++n;} const inc=counter(); console.log(inc(),inc());
+function counter(){
+    let n=0;
+    return ()=>++n;
+    } 
+    const inc = counter(); 
+    console.log ( inc(), inc());
 ```
 
 2. Input validate karo aur invalid case ko clearly handle karo.
