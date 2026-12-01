@@ -11,7 +11,9 @@
 1.
 
 ```js
-const b=document.querySelector("button"), p=document.querySelector("p"); b.addEventListener("click",()=>p.textContent="Updated");
+const b = document.querySelector("button"), 
+p=document.querySelector("p"); 
+b.addEventListener("click",()=>p.textContent = "Updated" );
 ```
 
 2. Input validate karo aur invalid case ko clearly handle karo.
