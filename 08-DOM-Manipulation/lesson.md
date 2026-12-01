@@ -7,7 +7,9 @@ DOM HTML ka object tree hai. querySelector element chunta hai; textContent conte
 ## Example and expected output
 
 ```js
-const button=document.querySelector("button"); const output=document.querySelector("p"); button.addEventListener("click",()=>output.textContent="Clicked");
+const button=document.querySelector("button"); 
+const output=document.querySelector("p"); 
+button.addEventListener("click",() => output.textContent = "Clicked" );
 ```
 
 ```text
