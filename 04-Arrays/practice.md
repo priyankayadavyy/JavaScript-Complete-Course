@@ -11,7 +11,8 @@
 1.
 
 ```js
-const a=[1,2,3,4,5,6].filter(n=>n%2===0); console.log(a,a.reduce((x,n)=>x+n,0));
+const a=[1,2,3,4,5,6].filter(n=>n%2===0); 
+console.log(a,a.reduce((x,n)=>x+n,0));
 ```
 
 2. Input validate karo aur invalid case ko clearly handle karo.
