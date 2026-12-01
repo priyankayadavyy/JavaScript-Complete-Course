@@ -11,7 +11,8 @@
 1.
 
 ```js
-const amount=Number(" 15 ".trim()); console.log(amount+5);
+const amount=Number(" 15 ".trim()); 
+console.log(amount+5);
 ```
 
 2. Input validate karo aur invalid case ko clearly handle karo.
