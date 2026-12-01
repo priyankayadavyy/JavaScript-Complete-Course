@@ -7,7 +7,9 @@ Strings immutable text hain. Number floating point hai; paisa paise/cents mein s
 ## Example and expected output
 
 ```js
-console.log("  hello ".trim().toUpperCase()); console.log(Number("42")+1); console.log((19.995).toFixed(2));
+console.log("  hello ".trim().toUpperCase()); 
+console.log(Number("42")+1); 
+console.log((19.995).toFixed(2));
 ```
 
 ```text
