@@ -2,7 +2,11 @@
 
 ## Hinglish explanation
 
-Array ordered list hai, index 0 se. map transform karta hai, filter select karta hai, reduce aggregate karta hai.
+Array ordered list hai.
+index 0 se.
+map transform karta hai.
+filter select karta hai.
+reduce aggregate karta hai.
 
 ## Example and expected output
 
