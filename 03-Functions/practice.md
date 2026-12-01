@@ -11,7 +11,8 @@
 1.
 
 ```js
-const average=(a,b)=>(a+b)/2; console.log(average(4,8));
+const average=(a,b)=>(a+b)/2; 
+console.log(average(4,8));
 ```
 
 2. Input validate karo aur invalid case ko clearly handle karo.
