@@ -7,7 +7,12 @@ Scope variable access define karta hai. Closure outer scope yaad rakhta hai. thi
 ## Example and expected output
 
 ```js
-function make(){let n=0;return ()=>++n;} const next=make(); console.log(next(),next());
+function make () {
+    let n=0;
+    return ()=>++n;
+    } 
+    const next=make(); 
+    console.log( next(), next());
 ```
 
 ```text
