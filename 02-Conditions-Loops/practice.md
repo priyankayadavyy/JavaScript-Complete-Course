@@ -11,7 +11,8 @@
 1.
 
 ```js
-const total=600; console.log(total>=500 ? total*.9 : total);
+const total=600; 
+console.log(total>=500 ? total*.9 : total);
 ```
 
 2. Input validate karo aur invalid case ko clearly handle karo.
