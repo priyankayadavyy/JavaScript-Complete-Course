@@ -1,116 +1,40 @@
-# JavaScript Complete Course 🚀
+# JavaScript Complete Course
 
-### From Beginner to Advanced | Learn JavaScript with Practical Examples
+A hands-on JavaScript course in Hinglish, arranged from fundamentals to browser APIs, advanced concepts, interviews, and projects. Follow modules `01` through `15` in order.
 
-Welcome to the **JavaScript Complete Course**! This repository is designed to help beginners learn JavaScript step by step, from basic concepts to advanced programming techniques.
+## Course map
 
-Whether you are starting your programming journey or preparing for developer interviews, this course will help you build strong JavaScript fundamentals.
-
-## 📚 What You Will Learn
-
-- JavaScript Fundamentals
-- Variables and Data Types
-- Operators and Conditional Statements
-- Loops and Functions
-- Arrays and Objects
-- DOM Manipulation
-- ES6+ Features
-- Asynchronous JavaScript
-- Promises and Async/Await
-- Closures, Hoisting and Scope
-- Event Loop and Execution Context
-- JavaScript Interview Questions
-- Real-World JavaScript Projects
-
-## 🗂️ Course Curriculum
-
-| Module | Topics |
+| Module | Focus |
 |---|---|
-| 01 | JavaScript Fundamentals |
-| 02 | Conditions and Loops |
-| 03 | Functions |
-| 04 | Arrays |
-| 05 | Objects |
-| 06 | Strings and Numbers |
-| 07 | Advanced JavaScript |
-| 08 | DOM Manipulation |
-| 09 | ES6+ Features |
-| 10 | Asynchronous JavaScript |
-| 11 | Error Handling |
-| 12 | Browser and Web APIs |
-| 13 | Advanced Concepts |
-| 14 | Interview Preparation |
-| 15 | Practical Projects |
+| 01 | Introduction, setup, variables, types, operators, conversion, comments |
+| 02 | Conditions, loops, break/continue |
+| 03 | Functions, parameters, callbacks, recursion |
+| 04 | Arrays, iteration, transformation, searching, sorting |
+| 05 | Objects, methods, copying, JSON |
+| 06 | String and number methods, formatting, Math |
+| 07 | Scope, hoisting, closures, `this`, prototypes |
+| 08 | DOM selection, updates, events, forms, accessibility |
+| 09 | ES6+ syntax, modules, collections |
+| 10 | Event loop, callbacks, promises, async/await, fetch |
+| 11 | Exceptions, custom errors, `try/catch/finally` |
+| 12 | Storage, timers, URL, clipboard, geolocation, browser APIs |
+| 13 | Execution context, prototypes, classes, generators, memory |
+| 14 | Interview questions and coding drills |
+| 15 | Calculator, todo, quiz, weather projects |
 
-## 🎯 Learning Approach
+## How to study
 
-Every topic includes:
+1. Read a module's `lesson.md` and run its `examples.js` with `node path/to/examples.js` (module 01 also has numbered examples; module 15 has browser projects instead).
+2. Solve `practice.md` before reading its solutions.
+3. DOM and browser API lessons run in a browser; examples requiring a page are marked. Node-only examples are safe to run directly.
+4. Weather uses a public endpoint and needs internet. Other projects run locally.
 
-- 📖 Concept Explanation
-- 💻 Practical Code Examples
-- 🧠 Interview Questions
-- ⚡ Output-Based Questions
-- ✍️ Coding Exercises
-- ✅ Practice Solutions
+Each module includes an easy Hinglish explanation, code and expected output, a real-world connection, interview questions, and solved practice. Browser security and user permission restrictions may limit some Web APIs.
 
-## 🛠️ Technologies Used
+## Requirements
 
-- JavaScript (ES6+)
-- HTML5
-- CSS3
-- Browser Developer Tools
-- Visual Studio Code
-- Git and GitHub
+Install a current Node.js LTS and use a modern browser/editor. Verify with `node -v`; run an example with `node filename.js`. No third-party packages are required for the core lessons.
 
-## 🚀 Projects
+## Course goal
 
-You will build practical projects during this course:
-
-1. Calculator
-2. To-Do Application
-3. Quiz Application
-4. Weather Application
-
-## 📌 Prerequisites
-
-- Basic computer knowledge
-- A code editor (VS Code recommended)
-- A modern web browser
-- Interest in learning programming
-
-No prior JavaScript experience is required!
-
-## 📖 How to Use This Repository
-
-1. Clone this repository.
-2. Open it in Visual Studio Code.
-3. Follow the modules in numerical order.
-4. Read explanations and run the code examples.
-5. Solve the practice questions.
-6. Build the projects.
-
-## 💻 Installation
-
-```bash
-git clone https://github.com/YOUR-USERNAME/javascript-complete-course.git
-
-cd javascript-complete-course
-```
-
-Replace `YOUR-USERNAME` with your GitHub username.
-
-## 🎓 Course Goal
-
-The goal of this repository is to provide a structured and practical JavaScript learning experience that helps learners become confident in writing JavaScript code and solving real-world programming problems.
-
-## ⭐ Support
-
-If you find this repository helpful, consider giving it a star ⭐.
-
----
-
-**Happy Learning & Happy Coding! 💛**
-
-Made with ❤️ for JavaScript Learners.
-
-:::
+Learn core JavaScript, write and debug programs, work with the DOM and async data, and build small browser projects independently.

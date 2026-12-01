@@ -1,71 +1,40 @@
-# 01. Introduction to JavaScript
+# 01. JavaScript ka Introduction
 
-## What is JavaScript?
+## JavaScript kya hai?
 
-JavaScript is a high-level, dynamically typed programming language used to make websites interactive and dynamic.
+JavaScript ek programming language hai jo web pages ko interactive banati hai. HTML page ka structure deta hai, CSS uska look set karta hai, aur JavaScript behavior aur logic add karta hai. Node.js jaise runtime se JavaScript browser ke bahar bhi chal sakta hai.
 
-JavaScript is one of the core technologies of web development:
+## JavaScript kahan use hota hai?
 
-- HTML – Defines the structure of a webpage.
-- CSS – Defines the design and styling.
-- JavaScript – Adds functionality and interactivity.
+- Websites aur web apps ke frontend mein.
+- Node.js ke saath backend services mein.
+- Mobile apps (jaise React Native) aur desktop tools mein.
+- Forms, menus, dashboards aur API-driven interfaces mein.
 
-## Why Learn JavaScript?
+## First program
 
-1. Used in frontend development.
-2. Used in backend development with Node.js.
-3. Used in mobile application development.
-4. Used in web applications and APIs.
-5. Essential for modern web development.
-
-## Features of JavaScript
-
-- Lightweight programming language.
-- Dynamically typed.
-- Event-driven.
-- Supports asynchronous programming.
-- Object-based and prototype-oriented.
-- Runs in web browsers and outside browsers using runtimes like Node.js.
-
-## Where is JavaScript Used?
-
-- Frontend: React.js, Next.js, Angular.
-- Backend: Node.js, Express.js.
-- Mobile: React Native.
-- Full Stack: MERN Stack.
-
-## First JavaScript Program
-
-```javascript
+```js
 console.log("Hello World!");
 ```
 
-### Output
+Output:
 
 ```text
 Hello World!
 ```
 
-## How JavaScript Works
+## JavaScript kaise run hota hai?
 
-JavaScript code is executed by a JavaScript engine.
+Browser ya Node.js apne JavaScript engine mein code execute karta hai. V8 Chrome aur Node.js mein, SpiderMonkey Firefox mein, aur JavaScriptCore Safari mein use hota hai.
 
-Examples:
+## Real-world use
 
-- V8 – Used in Google Chrome and Node.js.
-- SpiderMonkey – Used in Firefox.
-- JavaScriptCore – Used in Safari.
+Button click par menu kholna ya form input validate karna JavaScript se hota hai.
 
-## Interview Questions
+## Interview questions
 
-1. What is JavaScript?
-2. Why is JavaScript used?
-3. Is JavaScript compiled or interpreted?
-4. Where can JavaScript run?
-5. What is a JavaScript engine?
+1. JavaScript frontend ke alawa kahan run kar sakta hai?
+2. JavaScript engine ka role kya hai?
+3. HTML, CSS aur JavaScript ke roles kaise alag hain?
 
-## Summary
-
-JavaScript is an essential programming language for modern web development. It helps developers build interactive websites, web applications, backend services and more.
-
-**Next Topic:** JavaScript Setup and Environment.
+**Next:** Setup aur environment.

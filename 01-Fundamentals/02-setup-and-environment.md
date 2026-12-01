@@ -1,78 +1,47 @@
-# 02. JavaScript Setup and Environment
+# 02. JavaScript Setup aur Environment
 
-## Requirements
+## Kya chahiye?
 
-To start learning JavaScript, you need:
+Code likhne ke liye editor (VS Code), run karne ke liye Node.js, aur browser JavaScript practice ke liye modern browser install karein.
 
-1. Visual Studio Code
-2. Google Chrome or another modern browser
-3. Node.js (LTS version)
-4. Basic knowledge of HTML
+## Installation verify karein
 
-## Step 1: Install VS Code
-
-Download: https://code.visualstudio.com/
-
-## Step 2: Install Node.js
-
-Download: https://nodejs.org/
-
-Install the LTS version.
-
-## Step 3: Verify Installation
-
-Open the VS Code terminal and run:
+VS Code terminal / PowerShell mein:
 
 ```bash
 node -v
 npm -v
 ```
 
-Both commands should display installed versions.
+Installed version numbers dikhne chahiye. `.js` file Node se run hoti hai: `node hello.js`.
 
-## Step 4: Create Your First JavaScript File
+## First file
 
-Create a file named:
+`hello.js` file banayein:
 
-`hello.js`
-
-Write:
-
-```javascript
+```js
 console.log("Welcome to JavaScript!");
 ```
 
-## Step 5: Run JavaScript
-
-Open the VS Code terminal and execute:
-
-```bash
-node hello.js
-```
-
-Output:
+Expected output:
 
 ```text
 Welcome to JavaScript!
 ```
 
-## Alternative: Run JavaScript in Browser
+Browser mein practice karne ke liye Developer Tools kholkar Console tab mein JavaScript type karein. Browser console aur Node.js global APIs alag hote hain.
 
-1. Open Google Chrome.
-2. Press F12.
-3. Open the Console tab.
-4. Type:
+## Practice
 
-```javascript
-console.log("Hello from Browser!");
-```
+1. Apna naam print karein.
+2. Favourite programming language print karein.
+3. `node hello.js` se file run karein.
 
-## Practice Task
+Solution: `console.log("Asha"); console.log("JavaScript");`
 
-1. Install Node.js.
-2. Create `hello.js`.
-3. Print your name.
-4. Print your favourite programming language.
-5. Run the file using Node.js.
+## Interview questions
 
-**Next Topic:** Variables in JavaScript.
+1. Node.js aur browser JavaScript environment mein ek difference?
+2. JavaScript file kaise execute karoge?
+
+**Next:** Variables.
