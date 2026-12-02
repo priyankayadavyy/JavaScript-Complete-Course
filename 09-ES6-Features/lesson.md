@@ -7,7 +7,10 @@ let/const, template literals, destructuring, spread/rest, optional chaining, nul
 ## Example and expected output
 
 ```js
-const user={profile:{name:"Mina"}}; const {profile:{name}}=user; console.log(`${name}: ${user.theme?.color ?? "blue"}`); console.log([... [1,2],3]);
+const user={profile:{name:"Mina"}}; 
+const {profile:{name}}=user; 
+console.log(`${name}: ${user.theme?.color ?? "blue"}`); 
+console.log([... [1,2],3]);
 ```
 
 ```text
