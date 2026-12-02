@@ -28,7 +28,10 @@ ES6+ Features ka use real apps mein input, data, UI ya repeated business logic k
 2. Nullish coalescing aur OR operator mein difference?
 3. Named export aur default export mein kya farq hai?
 
-`Map` arbitrary key types rakhta hai; `Set` unique values rakhta hai. ES modules mein `export`/`import` se code files mein divide hota hai; browser mein `<script type="module">` chahiye.
+`Map` arbitrary key types rakhta hai; 
+`Set` unique values rakhta hai. 
+ES modules mein `export`/`import` se code files mein divide hota hai; 
+browser mein `<script type="module">` chahiye.
 
 ```js
 const tags = new Set(["js", "js", "web"]);
