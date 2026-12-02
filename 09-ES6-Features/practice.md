@@ -11,7 +11,10 @@
 1.
 
 ```js
-const a=[1,2], copy=[...a,3]; const greet=(name="Guest")=>`Hi ${name}`; console.log(copy,greet());
+const a=[1,2], 
+copy=[...a,3]; 
+const greet=(name="Guest")=>`Hi ${name}`; 
+console.log(copy,greet());
 ```
 
 2. Input validate karo aur invalid case ko clearly handle karo.
