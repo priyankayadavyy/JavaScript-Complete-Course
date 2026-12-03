@@ -34,4 +34,6 @@ const timer = setTimeout(() => console.log("Later"), 1000);
 clearTimeout(timer); // callback run hone se pehle cancel
 ```
 
-Browser demo: open this folder's `index.html`. Save button writes and reads a theme in local storage. Location button prompts for permission; coordinates appear only if access is granted.
+Browser demo: open this folder's `index.html`.
+Save button writes and reads a theme in local storage.
+Location button prompts for permission; coordinates appear only if access is granted.
