@@ -16,7 +16,7 @@ try {
     if (!Number.isFinite(n)) throw new Error("Invalid number");
     } catch(e) {
         console.log(e.message);
-        }
+    }
 ```
 
 2. Input validate karo aur invalid case ko clearly handle karo.
