@@ -1,4 +1,4 @@
-const status = document.querySelector("#status");
+const status = document.querySelector ("#status");
 
 document.querySelector("#save").addEventListener("click", () => {
   localStorage.setItem("course-theme", "dark");
