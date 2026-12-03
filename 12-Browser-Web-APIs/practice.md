@@ -11,7 +11,9 @@
 1.
 
 ```js
-const o={theme:"dark"}; localStorage.setItem("prefs",JSON.stringify(o)); console.log(JSON.parse(localStorage.getItem("prefs")).theme);
+const o={theme:"dark"}; 
+localStorage.setItem ("prefs",JSON.stringify(o)); 
+console.log (JSON.parse( localStorage.getItem("prefs")).theme);
 ```
 
 2. Input validate karo aur invalid case ko clearly handle karo.
