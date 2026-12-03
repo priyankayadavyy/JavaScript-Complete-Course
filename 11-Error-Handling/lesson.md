@@ -7,7 +7,11 @@ try/catch exceptions handle karta hai; finally cleanup ke liye hamesha chal sakt
 ## Example and expected output
 
 ```js
-try { const n=Number("20"); if(!Number.isFinite(n)) throw new Error("Invalid number"); console.log(n); } catch(e) { console.log(e.message); } finally { console.log("finished"); }
+try { 
+    const n=Number("20"); 
+    if(!Number.isFinite(n)) throw new Error("Invalid number"); 
+    console.log(n); 
+    } catch(e) { console.log(e.message); } finally { console.log("finished"); }
 ```
 
 ```text
