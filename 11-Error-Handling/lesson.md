@@ -14,7 +14,9 @@ try {
     } 
     catch(e) { 
         console.log(e.message); 
-        } finally { console.log("finished"); }
+        } finally { 
+            console.log("finished"); 
+            }
 ```
 
 ```text
