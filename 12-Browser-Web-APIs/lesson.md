@@ -8,7 +8,8 @@ Web APIs browser capabilities hain, language core nahi. localStorage strings rak
 
 ```js
 // Browser console: localStorage.setItem("theme","dark"); console.log(localStorage.getItem("theme"));
-const params=new URLSearchParams("?q=js"); console.log(params.get("q"));
+const params=new URLSearchParams("?q=js"); 
+console.log(params.get("q"));
 ```
 
 ```text
